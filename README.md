@@ -1,2 +1,2 @@
 # Grupo-N5--Repository
-Repository of the group number 5, to txurdiniga CIFP
+Repository of the group number 5, to txurdinaga CIFP
